@@ -1,7 +1,7 @@
 ---
 layout: post
 title: What Most Bay Area Owners Don't Know About Opportunity Zones
-date: 2026-10-29T05:00:00Z
+date: 2026-11-30T05:00:00Z
 tags:
 excerpt: The federal government is offering an opportunity to invest in Silicon
   Valley real estate tax-free
