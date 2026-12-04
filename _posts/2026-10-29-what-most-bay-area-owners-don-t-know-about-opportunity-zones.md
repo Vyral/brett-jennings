@@ -11,7 +11,7 @@ pullquote: The federal headline is powerful. How California treats it is the
 enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: true
-youtube_alternate_image: /uploads/the-federal-gov-t-just-created-an-opportunity-to-invest-in-silicon-valley-real-estate-tax-free-2.jpg
+youtube_alternate_image: /uploads/the-federal-gov-t-just-created-an-opportunity-to-invest-in-silicon-valley-real-estate-tax-free-2-2.jpg
 youtube_code: UEnf826Xh3Y
 hidden: false
 ---
