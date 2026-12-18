@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Why a Cash Offer Could Cost You $250,000
-date: 2026-12-17T05:00:00Z
+date: 2026-12-16T05:00:00Z
 tags:
 excerpt: Two sisters nearly sold their inherited home to a cash buyer. Exposing
   it to the market changed the price by more than a quarter million dollars.
